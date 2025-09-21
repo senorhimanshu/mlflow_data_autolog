@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/52b01adb50534900a8a6b03ae6143ace/artifacts
+end_time: 1758479632046
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: 52b01adb50534900a8a6b03ae6143ace
+run_name: stately-shark-760
+run_uuid: 52b01adb50534900a8a6b03ae6143ace
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479631954
+status: 3
+tags: []
+user_id: senor

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/2a0169dd1211450682416c4f046c5767/artifacts
+end_time: 1758479631056
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: 2a0169dd1211450682416c4f046c5767
+run_name: colorful-ape-134
+run_uuid: 2a0169dd1211450682416c4f046c5767
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479630962
+status: 3
+tags: []
+user_id: senor

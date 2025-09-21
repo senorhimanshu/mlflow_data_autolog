@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/a48c1b2e0a6b4d2e89fe5497807106d0/artifacts
+end_time: 1758479631662
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: a48c1b2e0a6b4d2e89fe5497807106d0
+run_name: sedate-moth-422
+run_uuid: a48c1b2e0a6b4d2e89fe5497807106d0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479631573
+status: 3
+tags: []
+user_id: senor

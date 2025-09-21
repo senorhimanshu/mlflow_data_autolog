@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/8d2dd378104143e886401efbc82939ae/artifacts
+end_time: 1758479631154
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: 8d2dd378104143e886401efbc82939ae
+run_name: bemused-conch-794
+run_uuid: 8d2dd378104143e886401efbc82939ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479631056
+status: 3
+tags: []
+user_id: senor

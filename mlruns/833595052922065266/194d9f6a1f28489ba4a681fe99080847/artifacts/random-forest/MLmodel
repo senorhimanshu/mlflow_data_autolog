@@ -1,0 +1,20 @@
+artifact_path: random-forest
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 2.8.1
+model_size_bytes: 853769
+model_uuid: ec59bf494474417089345b5d27e0dfaf
+run_id: 194d9f6a1f28489ba4a681fe99080847
+utc_time_created: '2025-09-21 18:33:52.205522'

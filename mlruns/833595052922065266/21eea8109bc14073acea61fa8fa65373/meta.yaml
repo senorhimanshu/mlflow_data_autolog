@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/21eea8109bc14073acea61fa8fa65373/artifacts
+end_time: 1758479631772
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: 21eea8109bc14073acea61fa8fa65373
+run_name: sassy-turtle-389
+run_uuid: 21eea8109bc14073acea61fa8fa65373
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479631665
+status: 3
+tags: []
+user_id: senor

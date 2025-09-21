@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/5cc40c3ae03f468a861d79bafbfe14f1/artifacts
+end_time: 1758479632132
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: 5cc40c3ae03f468a861d79bafbfe14f1
+run_name: melodic-sloth-682
+run_uuid: 5cc40c3ae03f468a861d79bafbfe14f1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479632053
+status: 3
+tags: []
+user_id: senor

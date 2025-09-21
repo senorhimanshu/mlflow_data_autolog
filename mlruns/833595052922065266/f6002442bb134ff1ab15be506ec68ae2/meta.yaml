@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/833595052922065266/f6002442bb134ff1ab15be506ec68ae2/artifacts
+end_time: 1758479631853
+entry_point_name: ''
+experiment_id: '833595052922065266'
+lifecycle_stage: active
+run_id: f6002442bb134ff1ab15be506ec68ae2
+run_name: merciful-gnat-640
+run_uuid: f6002442bb134ff1ab15be506ec68ae2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758479631778
+status: 3
+tags: []
+user_id: senor
