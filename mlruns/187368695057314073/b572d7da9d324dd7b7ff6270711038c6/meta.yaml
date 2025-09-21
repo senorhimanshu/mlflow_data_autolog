@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/187368695057314073/b572d7da9d324dd7b7ff6270711038c6/artifacts
+deleted_time: 1758460081560
+end_time: 1758459873400
+entry_point_name: ''
+experiment_id: '187368695057314073'
+lifecycle_stage: deleted
+run_id: b572d7da9d324dd7b7ff6270711038c6
+run_name: adaptable-bug-234
+run_uuid: b572d7da9d324dd7b7ff6270711038c6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758459872731
+status: 4
+tags: []
+user_id: senor

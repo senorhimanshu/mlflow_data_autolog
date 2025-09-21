@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/mlops/advanced-mlflow/mlruns/187368695057314073/a264e01315dd49d8a518aad205106a4c/artifacts
+end_time: 1758460047761
+entry_point_name: ''
+experiment_id: '187368695057314073'
+lifecycle_stage: active
+run_id: a264e01315dd49d8a518aad205106a4c
+run_name: suave-jay-875
+run_uuid: a264e01315dd49d8a518aad205106a4c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758460043124
+status: 3
+tags: []
+user_id: senor

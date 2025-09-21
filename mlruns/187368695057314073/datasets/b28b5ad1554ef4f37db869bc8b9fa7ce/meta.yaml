@@ -1,0 +1,9 @@
+digest: '86447323'
+name: dataset
+profile: '{"num_rows": 30, "num_elements": 120}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "sepal.length"}, {"type":
+  "double", "name": "sepal.width"}, {"type": "double", "name": "petal.length"}, {"type":
+  "double", "name": "petal.width"}]}'
+source: '{"tags": {"mlflow.user": "senor", "mlflow.source.name": "train_autolog.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code
